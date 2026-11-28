@@ -7,6 +7,10 @@ on:
     branches: [master]
   workflow_dispatch:
 
+# El GITHUB_TOKEN solo puede leer el repositorio (mínimo privilegio)
+permissions:
+  contents: read
+
 # Con shell: bash, GitHub ejecuta los run con -eo pipefail
 defaults:
   run:
